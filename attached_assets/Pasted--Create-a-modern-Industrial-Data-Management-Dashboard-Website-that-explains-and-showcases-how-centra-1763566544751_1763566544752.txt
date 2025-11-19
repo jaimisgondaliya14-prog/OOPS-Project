@@ -1,0 +1,94 @@
+“Create a modern Industrial Data Management Dashboard Website that explains and showcases how centralized data is collected from manufacturing, testing, field service, and sales departments.
+The website should look professional, clean, and technology-focused with a dark theme or industrial theme.
+Include the following sections and features:
+
+⸻
+
+🔹 Home Page
+	•	Hero section with headline: “Centralized Industrial Data Management Platform”
+	•	Sub-text: Real-time insights from manufacturing, testing, field, and sales data.
+	•	Call-to-action buttons: “View Dashboards” and “Explore Data Pipeline”
+	•	Modern background animations or illustrations (data flow, IoT, analytics)
+
+⸻
+
+🔹 About the Platform
+	•	Brief explanation of data centralization
+	•	How the platform collects and integrates data
+	•	Icons for Manufacturing, Testing, Field, Sales
+
+⸻
+
+🔹 Dashboard Demo Pages
+
+Manufacturing Dashboard
+	•	Simulated real-time charts for machine health, sensor data, output rate, downtime
+
+Testing & Quality Dashboard
+	•	Charts for defect rates, pass–fail percentage, QC trends
+
+Field Service Dashboard
+	•	Service logs, recurring issues, failure heatmaps
+
+Sales Dashboard
+	•	Regional sales analytics, customer feedback, market trends
+
+Each dashboard should include sample widgets, graphs, and KPIs.
+
+⸻
+
+🔹 Data Pipeline Flow
+	•	A visual representation of:
+	•	Data Sources
+	•	Ingestion
+	•	Integration (ETL)
+	•	Centralized storage
+	•	Analytics
+	•	Visualization
+	•	End users
+
+Include animated arrows or flow diagrams.
+
+⸻
+
+🔹 Real-Time Analytics Section
+	•	Explain how real-time data streams work
+	•	Simulated live graph (no actual backend required)
+	•	IoT sensor data mock-up
+
+⸻
+
+🔹 Reports Section
+	•	Downloadable sample reports
+	•	Example KPIs
+	•	Compliance and quality reports
+
+⸻
+
+🔹 Login / Admin Panel Page
+	•	Login form (username/password)
+	•	Admin dashboard preview
+	•	Role-based access explanation
+
+⸻
+
+🔹 Contact Page
+	•	Simple contact form
+	•	Email & phone placeholder
+	•	Location map or office section
+
+⸻
+
+Design Requirements
+	•	Industrial/tech modern design
+	•	Dark or blue/grey theme
+	•	Clean layout with graphical charts
+	•	Use icons, data visuals, dashboard UI elements
+	•	Smooth animations and transitions
+	•	Responsive for desktop, tablet, and mobile
+
+⸻
+
+Website Goal
+
+Create a website that feels like a real industrial data analysis platform, demonstrating how a centralized data system works with dashboards, analytics, and pipeline visualization.
